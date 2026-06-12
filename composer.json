@@ -20,6 +20,22 @@
             "email": "bdumitrua@gmail.com"
         }
     ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../http",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../routing",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
     "minimum-stability": "dev",
     "require": {
         "php": "^8.4",
